@@ -41,4 +41,3 @@ error (reason)
 ```
 
 Where `selector` is the field which the system have detected an arising conflict.
-

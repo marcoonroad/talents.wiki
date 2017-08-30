@@ -29,4 +29,3 @@ local reason = require ('talents.internals.reason').ownership (selector, value)
 
 error (reason)
 ```
-

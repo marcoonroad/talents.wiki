@@ -21,4 +21,3 @@ local child = talents.extend (parent, definitions)
 Talent inheritance also works internally in the same way of talent definition: the passed definitions are cloned through an iteration
 (using the passed configuration's iterator). Shallow cloning is used in the inheritance internals, but deep cloning can be provided
 (with a custom configuration) as well.
-

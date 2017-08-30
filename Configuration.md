@@ -45,4 +45,3 @@ Another configuration here is the `iterator`, which is by default `pairs`. It is
 this library, you can anyways plug your own definition and iterate private/protected fields, or even restrict the
 iteration for some sort of subjective/contextual fields. As said previously on the introduction, it is also possible
 to provide an iterator which performs deep cloning.
-

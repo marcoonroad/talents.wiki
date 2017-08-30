@@ -41,7 +41,7 @@ Enough of cheap talking, to perform activation we will rather say:
 
 ```lua
 local result = {
-        talents.activate (talent, object, scope, ...)
+    talents.activate (talent, object, scope, ...)
 }
 ```
 
@@ -49,7 +49,7 @@ Where scope will be often bound to something like that below:
 
 ```lua
 local function scope (subject, ...)
-        -- perform some actions on subject here --
+    -- perform some actions on subject here --
 end
 ```
 
@@ -57,4 +57,3 @@ Internally, it will lazily compute a talent application, the result of such appl
 talent and target object, so further activations on these pairs will avoid unnecessary re-computation. Note that the
 lifetime of the associated subject depends on that pair, if some of these objects die, the subject will be dead as
 well (unless there are leaked references, but these will be pretty useless due the death of one needed key).
-

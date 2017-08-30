@@ -27,4 +27,3 @@ assert (rawequal (talent1, talent2))
 ```
 
 Holds for all talent1 existing in the set of talents, and also for all object existing in the set of Lua's objects.
-
